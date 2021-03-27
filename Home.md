@@ -1,4 +1,4 @@
-#Reimu
+# Reimu
 
 This project's reason for existence is for me to learn JavaScript.
 Main topics being :
