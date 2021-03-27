@@ -1,3 +1,8 @@
+
+![](https://i.imgur.com/LbJEOhY.jpg)
+[<p align=center> Original Artwork](https://www.pixiv.net/en/artworks/78375788)<p align=center>
+
+***
 # Reimu
 
 This project's reason for existence is for me to learn JavaScript.
@@ -47,6 +52,27 @@ I publicized this repo for new-comers to JavaScript to get a better understandin
         <li>Character Search</li>
     </ul>
 </details>
+
+<details>
+    <summary>6. nHentai Commands. </summary>
+    <ul>
+        <li>Search by id</li>
+        <li>Query by name, tag, author</li>
+    </ul>
+</details>
+
+<details>
+    <summary>6. SauceNAO Commands. </summary>
+    <ul>
+        <li>Find the source of a weeb-ish image.</li>
+    </ul>
+</details>
+
+## Planned to do
+
+1. Pixiv illustration and user finder. (PCKE OAuth2 flow).
+2. Find a source of an audio file by using Musicbrainz info with AcoustID fingerprints.
+3. Completely move to slash commands ('/').
 
 Download the files and make a ``.env`` file to include tokens.
 run ``npm install`` and then ``node .``
